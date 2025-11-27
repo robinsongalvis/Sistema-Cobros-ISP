@@ -1,3 +1,16 @@
+
+# Ignorar carpeta de entorno virtual
 venv/
 __pycache__/
-.DS_Store 
+
+# Ignorar base de datos (para no subir datos de prueba reales)
+*.db
+
+# Ignorar archivos del sistema Mac
+.DS_Store
+
+# Ignorar el ejecutable de Ngrok (es muy pesado y ya lo puedes descargar luego)
+ngrok
+
+# Ignorar archivos de configuración de VS Code
+.vscode/
